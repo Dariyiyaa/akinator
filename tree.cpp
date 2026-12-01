@@ -8,10 +8,10 @@ errorReturn NodeInit(char* node_data, struct Node** node)
 {
     *node = (struct Node*)malloc(sizeof(struct Node));
     
-    if(node == NULL)
+    if(*node == NULL)
     {
         CREATE_RETURNING_VALUE(CantAllocateMemory)
-    }
+    }   
 
     (*node) -> data = node_data;
     (*node) -> no_left = NULL;

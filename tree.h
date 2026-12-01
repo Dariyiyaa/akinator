@@ -22,6 +22,14 @@ struct Tree
 
 errorReturn NodeInit(char* node_data, struct Node** node);
 
+errorReturn AddQuestionToTree(char* parent_node_data, struct Node* node);
+
+errorReturn AskQuestions(struct Node* parent_node);
+
+errorReturn DeleteNode(struct Node** node);
+
+errorReturn DeleteTree(struct Tree* tree);
+
 
 #define ASK_NEXT_QUESTION                       \
     if(user_answer == 'y')                      \
